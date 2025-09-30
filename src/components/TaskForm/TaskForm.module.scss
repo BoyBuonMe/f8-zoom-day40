@@ -1,0 +1,15 @@
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 5px 10px;
+}
+
+.action {
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
